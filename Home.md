@@ -10,25 +10,30 @@ Date: 1/25/2024
 ## Summary
 The purpose of this lab is to go over basic circuits and base knowledge that students should have from previous electrical courses. A few of the concepts reviewed included the basic composition of circuits, Kirchhoff's voltage law (KVL), Kirchhoff's current law (KCL), Thevenin's theorem, and the Superposition Theorem. The result of this project was that the previously mentioned theories were proved in practice. 
 
-### Circuit Design
+## Laboratory Procedure
+
+### Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard. 
+>
+* Task 1 - Build a simple soldered circuit. 
+* Task 2 - Learn the proper techniques for soldering.
 
 Circuit 1 - Series Circuit
 
-The following circuit was assembled through soldering. 
+- Build the following circuit by soldering the components to a solder breadboard. Vin= 10V, R1=1K,
+R2=2.2K, R3=5.1K.
 
 ![SERIES](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/Lab2Series.JPG)
+
+- Solder a pair of cables to the terminals of R1 and R3 in order to connect the power supply and DMM.
+
+
+### Objective 2: Analyze a circuit to verify Kirchhoff’s voltage law (KVL) and Kirchhoff’s current law (KCL), and to apply Thevenin’s and superposition theorems to the analysis of electrical circuits. 
 
 Circuit 2 - Parallel Circuit
 
 The following circuit was constructed on a breadboard.
 
 ![Bigcircuit](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/Lab2Circuit.JPG )
-
-### Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard. 
->
-* Task 1 - Build a simple soldered circuit. 
-* Task 2 - Learn the proper techniques for soldering. 
- 
 
 ### Objective 2: Analyze a circuit to verify Kirchhoff’s voltage law (KVL) and Kirchhoff’s current law (KCL), and to apply Thevenin’s and superposition theorems to the analysis of electrical circuits. 
 * Task 1 - To verify the validity of KVL and KCL laws. 
@@ -53,13 +58,6 @@ KCL States that the sum of currents flowing into and out of a node must be equal
 ![](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/wiki%20images/Thevenin.JPG)
 
 * Task 3 - To confirm the validity of Thevenin’s and superposition theorems. 
-
-## Laboratory Procedure
-
-### Part 1 - Series Circuit
-
-1. 
-### Part 2 - Parallel Circuit
 
 
 ## Results
