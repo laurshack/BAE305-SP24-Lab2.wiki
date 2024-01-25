@@ -85,8 +85,3 @@ All data was collected using Fluke DMM.
 In this lab, several topics were touched on. These included soldering, KCL, KVL, and Thevenin circuit analysis. Working with soldering was meant to introduce the practice to students. Working with KCL and KVL helped students review these important concepts both in theory and in practice. Kirchhoff's laws are important to use when developing circuits, they can be used to analyze the amount of voltage or current at a point. This is notable because some components must operate at specific voltages of currents. The use of Thevenin theorem is also important when analyzing circuits.
 
 
-Or perhaps a nicer smaller, centered image like this (using html):
-
-<p align="center">
-  <img src=https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg width=50%>
-</p>
