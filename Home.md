@@ -8,7 +8,7 @@ Group members:
 Date: 1/25/2024
 
 ## Summary
-The purpose of this lab is
+The purpose of this lab is to go over basic circuits and base knowledge that students should have from previous electrical courses. A few of the concepts reviewed included the basic composition of circuits, Kirchhoff's voltage law (KVL), Kirchhoff's current law (KCL), Thevenin's theorem, and the Superposition Theorem. The result of this project was that the previously mentioned theories were proved in practice. 
 
 ### Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard. 
 >
