@@ -27,9 +27,6 @@ The following circuit was constructed on a breadboard.
 ### Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard. 
 >
 * Task 1 - Build a simple soldered circuit. 
-
->1. 
->2. 
 * Task 2 - Learn the proper techniques for soldering. 
  
 
