@@ -19,45 +19,47 @@ The purpose of this lab is to go over basic circuits and base knowledge that stu
 
 Circuit 1 - Series Circuit
 
-- Build the following circuit by soldering the components to a solder breadboard. Vin= 10V, R1=1K,
-R2=2.2K, R3=5.1K.
+1. Build the following circuit by soldering the components to a solder breadboard.
 
 ![SERIES](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/Lab2Series.JPG)
 
-- Solder a pair of cables to the terminals of R1 and R3 in order to connect the power supply and DMM.
+2. Solder a pair of cables to the terminals of R1 and R3 in order to connect the power supply and DMM.
 
 
 ### Objective 2: Analyze a circuit to verify Kirchhoff’s voltage law (KVL) and Kirchhoff’s current law (KCL), and to apply Thevenin’s and superposition theorems to the analysis of electrical circuits. 
+>
+* Task 1 - To verify the validity of KVL and KCL laws. 
+* Task 2 - To apply the superposition and Thevenin’s theorems to the analysis of electrical circuits. 
+* Task 3 - To confirm the validity of Thevenin’s and superposition theorems. 
+
+Circuit 1 - Series Circuit
+>
+For the circuit built in the previous part, follow the following steps:
+1. Using DMM verify resistor values.
+2. Set the DC Power Supply at 10VDC and connect it to the circuit.
+3. Using DMM (check DMM settings), measure the voltage drop across each resistor in the above
+circuit.
+4. Check the DMM settings AND LEAD CONNEXION and measure the current in the circuit.
+5. Record the results on a table.
 
 Circuit 2 - Parallel Circuit
 
-The following circuit was constructed on a breadboard.
+1. Build the following circuit on a regular breadboard.
 
 ![Bigcircuit](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/Lab2Circuit.JPG )
 
-### Objective 2: Analyze a circuit to verify Kirchhoff’s voltage law (KVL) and Kirchhoff’s current law (KCL), and to apply Thevenin’s and superposition theorems to the analysis of electrical circuits. 
-* Task 1 - To verify the validity of KVL and KCL laws. 
-
-KVL states that the sum of all voltage changes within a circuit must equal 0. 
-Using the Series circuit KVL was analyzed,
-
-| Component | Voltage Measured | Sum |
-|:---:|:---:|:---:|
-|Power Supply|9.88V|9.96V|
-|R1|0.183V|9.8V|
-|R2|0.402V|9.4V|
-|R3|9.42V|0V|
-
-The sum of all voltage changes within the circuit was equal to 0. This aligns with KVL laws.
-
-KCL States that the sum of currents flowing into and out of a node must be equal to 0.
+2. Verify that the DCPS is within .1V of the stated voltage.
+3. Using DMM verify resistor values.
+4. Measure and record the voltage (VL) drop across R5.
+5. Measure and record the current (IL) through R5.
+6. Remove R5. Circuit should look like below. Notice that I3 only goes through R4 now. It is no longer
+split with R5.
 
 
-* Task 2 - To apply the superposition and Thevenin’s theorems to the analysis of electrical circuits. 
 
 ![](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/wiki%20images/Thevenin.JPG)
 
-* Task 3 - To confirm the validity of Thevenin’s and superposition theorems. 
+
 
 
 ## Results
@@ -81,6 +83,19 @@ All data was collected using Fluke DMM.
 |    C3     | 0.01    | +/- 10% | 0.0103  | No   | 
 |    C4     | 0.001   | +/- 10% | 0.00129 | No   | 
 
+
+Task 1: KVL states that the sum of all voltage changes within a circuit must equal 0. 
+Using the Series circuit KVL was analyzed,
+| Component | Voltage Measured | Sum |
+|:---:|:---:|:---:|
+|Power Supply|9.88V|9.96V|
+|R1|0.183V|9.8V|
+|R2|0.402V|9.4V|
+|R3|9.42V|0V|
+
+The sum of all voltage changes within the circuit was equal to 0. This aligns with KVL laws.
+
+KCL States that the sum of currents flowing into and out of a node must be equal to 0.
 
 ## Discussion
 ***Discussion Question 1:*** How much power does each resistor dissipate? Each branch? Total power? Is the power in equal to the power out? 
