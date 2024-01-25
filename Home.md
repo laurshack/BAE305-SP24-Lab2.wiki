@@ -13,6 +13,7 @@ The purpose of this lab is to go over basic circuits and base knowledge that stu
 ### Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard. 
 >
 * Task 1 - Build a simple soldered circuit. 
+
 >1. 
 >2. 
 * Task 2 - Learn the proper techniques for soldering. 
@@ -26,8 +27,13 @@ The purpose of this lab is to go over basic circuits and base knowledge that stu
 ## Laboratory Procedure
 
 ### Part 1 - Series Circuit
+
+![SERIES](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/Lab2Series.JPG)
+
 1. 
 ### Part 2 - Parallel Circuit
+
+![Bigcircuit](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/Lab2Circuit.JPG)
 
 
 ## Results
