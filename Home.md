@@ -17,7 +17,7 @@ The purpose of this lab is to go over basic circuits and base knowledge that stu
 * Task 1 - Build a simple soldered circuit. 
 * Task 2 - Learn the proper techniques for soldering.
 
-Circuit 1 - Series Circuit
+#### Series Circuit
 
 1. Build the following circuit by soldering the components to a solder breadboard.
 
@@ -32,9 +32,9 @@ Circuit 1 - Series Circuit
 * Task 2 - To apply the superposition and Thevenin’s theorems to the analysis of electrical circuits. 
 * Task 3 - To confirm the validity of Thevenin’s and superposition theorems. 
 
-Circuit 1 - Series Circuit
+#### Part 1 - Series Circuit
 >
-For the circuit built in the previous part, follow the following steps:
+Use the circuit built in the previous part, follow the following steps:
 1. Using DMM verify resistor values.
 2. Set the DC Power Supply at 10VDC and connect it to the circuit.
 3. Using DMM (check DMM settings), measure the voltage drop across each resistor in the above
@@ -42,8 +42,9 @@ circuit.
 4. Check the DMM settings AND LEAD CONNEXION and measure the current in the circuit.
 5. Record the results on a table.
 
-Circuit 2 - Parallel Circuit
-
+#### Part 2 - Parallel Circuit
+>
+Part 2.1 - KCL
 1. Build the following circuit on a regular breadboard.
 
 ![Bigcircuit](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/Lab2Circuit.JPG )
@@ -55,11 +56,27 @@ Circuit 2 - Parallel Circuit
 6. Remove R5. Circuit should look like below. Notice that I3 only goes through R4 now. It is no longer
 split with R5.
 
+![image](https://github.com/Rebeccastacy/picture/assets/156240511/17fa7973-7238-4d55-8e94-10fa667a7f5a)
+
+7. Measure and record the currents I1, I2, I3 without R5 in the circuit. Please make sure to take the
+direction of the current flows into account.
+
+Part 2.2 - KVL
+
+1. This part starts with R5 still removed! 
+2. Using the DMM measure and record the voltage drop across all resistors. R1, R2, R3, R4
+
+Part 2.3 - Thevenin's Theorem
+
+1. Thevenin’s Theorem states that all linear circuits, regardless of number of components, can be
+expressed as a circuit with one equivalent voltage source and one equivalent resistance. Once
+you reach this section of the lab, confer with the instructor to determine how to calculate these
+values.
+2. Calculate RTH, VTH, IN, VL, and IL using the previously measured values for R1, R2, R3, and R4.
+3. Compare with previously measured results for IL and VL.
 
 
 ![](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/wiki%20images/Thevenin.JPG)
-
-
 
 
 ## Results
@@ -67,25 +84,19 @@ split with R5.
 All data was collected using Fluke DMM.
 
 ### Part 1 - Series Circuit
-| Resistor | Color code | Expected Resistance (Ω) | Min allowable value (Ω) | Max allowable  value (Ω) | Measured Resistance (Ω) |
-|:--------:|:----------:|:-----------------------:|:-----------------------:|:------------------------:|:-----------------------:|
-|   R1     | Red, black, orange, gold    | 20000 +/- 5%   | 19000   | 21000   | 19770   |          
-|   R2     | Brown, black, orange, gold  | 10000 +/- 5%   | 9500    | 10500   | 9950    |
-|   R3     | Red, red, black, gold       | 22 +/- 5%      | 20.9    | 23.1    | 21.9    |
-|   R4     | Orange, orange, green, gold | 3300000 +/- 5% | 3135000 | 3465000 | 3378000 |
+<img src="https://github.com/laurshack/BAE305-SP24-Lab2/assets/156240511/5898209e-44ba-4099-afd9-fc10f636d3b1" width=30% height=30%>
+
+#### Resistor values
+|Resistor | Expected Value | Measured Values |
+|:----:|:----:|:----:|
+| R1| 1kΩ | 0.988kΩ |
+| R2 | 2.2kΩ | 2.18kΩ |
+| R3 | 5kΩ | 51kΩ |
+
+**  For R3 we used a 50kΩ resistor (green, brown, orange, gold) instead of the required 5kΩ resistor (green, brown, red, gold).
 
 
-### Part 2 - Parallel Circuit
-| Capacitor | Expected Capacitance (Ω) | Tolerance | Measured Capacitance (μF) | Polar? |
-|:---------:|:------------------------:|:---------:|:-------------------------:|:------:|
-|    C1     | 100     | +/- 2%  | 97.4    | Yes  |          
-|    C2     | 100     | +/- 2%  | 106.4   | Yes  | 
-|    C3     | 0.01    | +/- 10% | 0.0103  | No   | 
-|    C4     | 0.001   | +/- 10% | 0.00129 | No   | 
-
-
-Task 1: KVL states that the sum of all voltage changes within a circuit must equal 0. 
-Using the Series circuit KVL was analyzed,
+#### Voltage drops
 | Component | Voltage Measured | Sum |
 |:---:|:---:|:---:|
 |Power Supply|9.88V|9.96V|
@@ -93,9 +104,87 @@ Using the Series circuit KVL was analyzed,
 |R2|0.402V|9.4V|
 |R3|9.42V|0V|
 
+Task 1: KVL states that the sum of all voltage changes within a circuit must equal 0. 
+Using the Series circuit KVL was analyzed,
+
 The sum of all voltage changes within the circuit was equal to 0. This aligns with KVL laws.
 
 KCL States that the sum of currents flowing into and out of a node must be equal to 0.
+
+#### Current Across Circuit
+| Measured | Calculated |  
+|:----:|:----:|
+|0.2mA | 0.188mA |
+
+<p align="center">
+
+// Current Calculation
+
+// $V = IR$
+
+// $R_{tot} = 1kΩ  + 2.2kΩ  + 50kΩ  = 53.2kΩ$  
+
+// $V = 10V$
+
+// $I = 10V/53.2kΩ  = 0.188mA$
+
+</p>
+
+
+### Part 2 - Parallel Circuit
+
+With $R_{5}$:
+
+<img src="https://github.com/Rebeccastacy/picture/assets/156240511/d97b112c-6bb2-45b3-b9a4-88bbe7431f8e" width=30% height=30%>
+
+
+Without $R_{5}$:
+
+<img src="https://github.com/Rebeccastacy/picture/assets/156240511/ba29eac5-c22a-47ea-af40-90c9e3eda4d6" width=30% height=30%>
+
+
+#### 2.1 - KCL
+
+#### Resistor values
+| Resistor | Color code | Expected Resistance (Ω) | Min allowable value (Ω) | Max allowable  value (Ω) | Measured Resistance (Ω) |
+|:--------:|:----------:|:-----------------------:|:-----------------------:|:------------------------:|:-----------------------:|
+|   R1     | Red, black, orange, gold    | 20000 +/- 5%   | 19000   | 21000   | 19770   |          
+|   R2     | Brown, black, orange, gold  | 10000 +/- 5%   | 9500    | 10500   | 9950    |
+|   R3     | Red, red, black, gold       | 22 +/- 5%      | 20.9    | 23.1    | 21.9    |
+|   R4     | Orange, orange, green, gold | 3300000 +/- 5% | 3135000 | 3465000 | 3378000 |
+
+#### Voltage across/Current through $R_{5}$
+| | Measured |
+|:----|:----:|
+| $V_{L}$ | 2.985V |
+| $I_{L}$ | 1.38mA |
+
+#### Currents
+
+| Currents | Measured Currents | Calculated Currents |
+|:----:|:----:|:----:|
+| $I_{R1}$ | 0.43mA | ? |
+| $I_{R2}$ | 0.39mA | ? |
+| $I_{R3}$ | 0.02mA | ? |
+
+#### 2.2 - KVL
+
+| Voltage | Measured Magnitude | Calculated Voltages |
+|:----:|:----:|:----:|
+| $V_{R1}$ | 1,918V | ? |
+| $V_{R2}$ | 2.526V | ? |
+| $V_{R3}$ | 5.562 | ? |
+| $V_{R4=R5}$ | 8.09V | ? |
+
+#### Part 2.3 - Thevenin
+
+|  | Calculated |
+|:----:|:----:|
+| $V_{TH}$ | ? |
+| $R_{TH}$ | ? |
+| $I_{N}$ | ? |
+| $V_{L}$ | ? |
+| $I_{L}$ | ? |
 
 ## Discussion
 ***Discussion Question 1:*** How much power does each resistor dissipate? Each branch? Total power? Is the power in equal to the power out? 
