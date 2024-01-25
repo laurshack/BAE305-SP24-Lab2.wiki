@@ -35,6 +35,22 @@ The following circuit was constructed on a breadboard.
 
 ### Objective 2: Analyze a circuit to verify Kirchhoff’s voltage law (KVL) and Kirchhoff’s current law (KCL), and to apply Thevenin’s and superposition theorems to the analysis of electrical circuits. 
 * Task 1 - To verify the validity of KVL and KCL laws. 
+
+KVL states that the sum of all voltage changes within a circuit must equal 0. 
+Using the Series circuit KVL was analyzed,
+
+| Component | Voltage Measured | Sum |
+|:---:|:---:|:---:|
+|Power Supply|9.88V|9.96V|
+|R1|0.183V|9.8V|
+|R2|0.402V|9.4V|
+|R3|9.42V|0V|
+
+The sum of all voltage changes within the circuit was equal to 0. This aligns with KVL laws.
+
+KCL States that the sum of currents flowing into and out of a node must be equal to 0.
+
+
 * Task 2 - To apply the superposition and Thevenin’s theorems to the analysis of electrical circuits. 
 
 ![](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/wiki%20images/Thevenin.JPG)
