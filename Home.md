@@ -10,6 +10,20 @@ Date: 1/25/2024
 ## Summary
 The purpose of this lab is to go over basic circuits and base knowledge that students should have from previous electrical courses. A few of the concepts reviewed included the basic composition of circuits, Kirchhoff's voltage law (KVL), Kirchhoff's current law (KCL), Thevenin's theorem, and the Superposition Theorem. The result of this project was that the previously mentioned theories were proved in practice. 
 
+### Circuit Design
+
+Circuit 1 - Series Circuit
+
+The following circuit was assembled through soldering. 
+
+![SERIES](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/Lab2Series.JPG)
+
+Circuit 2 - Parallel Circuit
+
+The following circuit was constructed on a breadboard.
+
+![Bigcircuit](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/Lab2Circuit.JPG )
+
 ### Objective 1: Learn soldering techniques by building a simple circuit on a solder breadboard. 
 >
 * Task 1 - Build a simple soldered circuit. 
@@ -22,21 +36,22 @@ The purpose of this lab is to go over basic circuits and base knowledge that stu
 ### Objective 2: Analyze a circuit to verify Kirchhoff’s voltage law (KVL) and Kirchhoff’s current law (KCL), and to apply Thevenin’s and superposition theorems to the analysis of electrical circuits. 
 * Task 1 - To verify the validity of KVL and KCL laws. 
 * Task 2 - To apply the superposition and Thevenin’s theorems to the analysis of electrical circuits. 
+
+![](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/wiki%20images/Thevenin.JPG)
+
 * Task 3 - To confirm the validity of Thevenin’s and superposition theorems. 
 
 ## Laboratory Procedure
 
 ### Part 1 - Series Circuit
 
-![SERIES](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/Lab2Series.JPG)
-
 1. 
 ### Part 2 - Parallel Circuit
 
-![Bigcircuit](https://github.com/laurshack/BAE305-SP24-Lab2/blob/main/Lab2Circuit.JPG)
-
 
 ## Results
+
+All data was collected using Fluke DMM.
 
 ### Part 1 - Series Circuit
 | Resistor | Color code | Expected Resistance (Ω) | Min allowable value (Ω) | Max allowable  value (Ω) | Measured Resistance (Ω) |
