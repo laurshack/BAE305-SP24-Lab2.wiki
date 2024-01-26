@@ -116,20 +116,11 @@ KCL States that the sum of currents flowing into and out of a node must be equal
 |:----:|:----:|
 |0.2mA | 0.188mA |
 
-<p align="center">
-
-// Current Calculation
-
-// $V = IR$
-
-// $R_{tot} = 1kΩ  + 2.2kΩ  + 50kΩ  = 53.2kΩ$  
-
-// $V = 10V$
-
-// $I = 10V/53.2kΩ  = 0.188mA$
-
-</p>
-
+<h4 align="center">Current Calculation</h4>
+<h4 align="center">$V = IR$</h4>
+<h4 align="center">$R_{tot} = 1kΩ  + 2.2kΩ  + 50kΩ  = 53.2kΩ$</h4>
+<h4 align="center">$V = 10V$</h4>
+<h4 align="center">$I = 10V/53.2kΩ  = 0.188mA$</h4>
 
 ### Part 2 - Parallel Circuit
 
@@ -171,7 +162,7 @@ Without $R_{5}$:
 
 | Voltage | Measured Magnitude | Calculated Voltages |
 |:----:|:----:|:----:|
-| $V_{R1}$ | 1,918V | ? |
+| $V_{R1}$ | 1.918V | ? |
 | $V_{R2}$ | 2.526V | ? |
 | $V_{R3}$ | 5.562 | ? |
 | $V_{R4=R5}$ | 8.09V | ? |
