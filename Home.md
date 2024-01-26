@@ -155,28 +155,28 @@ Without $R_{5}$:
 
 | Currents | Measured Currents | Calculated Currents |
 |:----:|:----:|:----:|
-| $I_{R1}$ | 0.43mA | ? |
-| $I_{R2}$ | 0.39mA | ? |
-| $I_{R3}$ | 0.02mA | ? |
+| $I_{1}$ | 0.43mA | 0.415mA |
+| $I_{2}$ | 0.39mA | 0.461mA |
+| $I_{3}$ | 0.02mA | 0.0457mA |
 
 #### 2.2 - KVL
 
 | Voltage | Measured Magnitude | Calculated Voltages |
 |:----:|:----:|:----:|
-| $V_{R1}$ | 1.918V | ? |
-| $V_{R2}$ | 2.526V | ? |
-| $V_{R3}$ | 5.562 | ? |
-| $V_{R4=R5}$ | 8.09V | ? |
+| $V_{R1}$ | 1.918V | 1.95V |
+| $V_{R2}$ | 2.526V | 3.13V |
+| $V_{R3}$ | 5.562V | 6.92V |
+| $V_{R4=R5}$ | 8.09V | 10.1V |
 
 #### Part 2.3 - Thevenin
 
 |  | Calculated |
 |:----:|:----:|
 | $V_{TH}$ | 8.09V |
-| $R_{TH}$ | ? |
-| $I_{N}$ | ? |
-| $V_{L}$ | ? |
-| $I_{L}$ | ? |
+| $R_{TH}$ | 24.53kΩ |
+| $I_{N}$ | 0.329 mA |
+| $V_{L}$ | 3.91V |
+| $I_{L}$ | 0.330mA |
 
 ## Discussion
 ***Discussion Question 1:*** How much power does each resistor dissipate? Each branch? Total power? Is the power in equal to the power out? 
@@ -209,6 +209,7 @@ $P_{branch3} = 0.8247mW$
 
 
 ***Discussion Question 2:*** Does $I_{TH} = I_{L}$?
+>
 In this circuit, both $I_{TH}$ and  $I_{L}$ are found by calculating the current through the the load using Ohms law and the Thevenin Voltage Theorem, so they would result in the same value. 
 
  
