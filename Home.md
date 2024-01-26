@@ -1,4 +1,4 @@
-# Lab 2 Report - For Good Measure: Basic Circuits *****Incomplete***
+# Lab 2 Report - For Good Measure: Basic Circuits 
 
 Group members:
 * Anastasia Myers
