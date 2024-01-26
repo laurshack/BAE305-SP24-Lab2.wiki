@@ -172,7 +172,7 @@ Without $R_{5}$:
 
 |  | Calculated |
 |:----:|:----:|
-| $V_{TH}$ | ? |
+| $V_{TH}$ | 8.06V |
 | $R_{TH}$ | ? |
 | $I_{N}$ | ? |
 | $V_{L}$ | ? |
@@ -183,23 +183,33 @@ Without $R_{5}$:
 
 Using $P=IV=I^2R = v^2/R$
 
+Resistors:
+
 $P_{R1} = 0.8247mW$
+
 $P_{R2} = 0.898514mW$
+
 $P_{R3} = 0.8247mW$
+
 $P_{R4} = 0.2975mW$
 
+Branches:
+
 $P_{branch1} = 0.8247mW$
+
 $P_{branch2} = 1.7232mW$
+
 $P_{branch3} = 0.8247mW$
 
-$P_{in}$ is less than $P_{out}$.  
+
+ $P_{total} = 3.3726mW$
+
+ $P_{in}$ is less than $P_{out}$.  
 
 
 
 ***Discussion Question 2:*** Does $I_{TH} = I_{L}$?
 In this circuit, both $I_{TH}$ and  $I_{L}$ are found by calculating the current through the the load using Ohms law and the Thevenin Voltage Theorem, so they would result in the same value. 
-
- 
 
  
 
