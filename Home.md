@@ -181,12 +181,18 @@ Without $R_{5}$:
 ## Discussion
 ***Discussion Question 1:*** How much power does each resistor dissipate? Each branch? Total power? Is the power in equal to the power out? 
 
-Using $P=IV=I^2R$ = v^2/R$
+Using $P=IV=I^2R = v^2/R$
+
 $P_{R1} = 0.8247mW$
 $P_{R2} = 0.898514mW$
 $P_{R3} = 0.8247mW$
 $P_{R4} = 0.2975mW$
 
+$P_{branch1} = 0.8247mW$
+$P_{branch2} = 1.7232mW$
+$P_{branch3} = 0.8247mW$
+
+$P_{in}$ is less than $P_{out}$.  
 
 
 
