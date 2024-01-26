@@ -116,20 +116,11 @@ KCL States that the sum of currents flowing into and out of a node must be equal
 |:----:|:----:|
 |0.2mA | 0.188mA |
 
-<p align="center">
-
-// Current Calculation
-
-// $V = IR$
-
-// $R_{tot} = 1kΩ  + 2.2kΩ  + 50kΩ  = 53.2kΩ$  
-
-// $V = 10V$
-
-// $I = 10V/53.2kΩ  = 0.188mA$
-
-</p>
-
+<h4 align="center">Current Calculation</h4>
+<h4 align="center">$V = IR$</h4>
+<h4 align="center">$R_{tot} = 1kΩ  + 2.2kΩ  + 50kΩ  = 53.2kΩ$</h4>
+<h4 align="center">$V = 10V$</h4>
+<h4 align="center">$I = 10V/53.2kΩ  = 0.188mA$</h4>
 
 ### Part 2 - Parallel Circuit
 
@@ -146,12 +137,13 @@ Without $R_{5}$:
 #### 2.1 - KCL
 
 #### Resistor values
-| Resistor | Color code | Expected Resistance (Ω) | Min allowable value (Ω) | Max allowable  value (Ω) | Measured Resistance (Ω) |
-|:--------:|:----------:|:-----------------------:|:-----------------------:|:------------------------:|:-----------------------:|
-|   R1     | Red, black, orange, gold    | 20000 +/- 5%   | 19000   | 21000   | 19770   |          
-|   R2     | Brown, black, orange, gold  | 10000 +/- 5%   | 9500    | 10500   | 9950    |
-|   R3     | Red, red, black, gold       | 22 +/- 5%      | 20.9    | 23.1    | 21.9    |
-|   R4     | Orange, orange, green, gold | 3300000 +/- 5% | 3135000 | 3465000 | 3378000 |
+| Resistor | Color code | Expected Resistance (KΩ) | Measured Resistance (KΩ) |
+|:--------:|:----------:|:-----------------------:|:-----------------------:|
+|   R1     | yellow, purple, red, gold | 4.7 +/- 5% | 4.633 |         
+|   R2     | blue, gray, red, gold  | 6.8 +/- 5%   | 6.7 |
+|   R3     | brown, green, orange, gold | 15 +/- 5% | 14.77 | 
+|   R4     | red, red, yellow, gold | 220 +/- 5% | 218.5 | 
+|   R5     | red, red, red, gold | 2.2 +/- 5% | 2.186 | 
 
 #### Voltage across/Current through $R_{5}$
 | | Measured |
@@ -171,7 +163,7 @@ Without $R_{5}$:
 
 | Voltage | Measured Magnitude | Calculated Voltages |
 |:----:|:----:|:----:|
-| $V_{R1}$ | 1,918V | ? |
+| $V_{R1}$ | 1.918V | ? |
 | $V_{R2}$ | 2.526V | ? |
 | $V_{R3}$ | 5.562 | ? |
 | $V_{R4=R5}$ | 8.09V | ? |
@@ -180,7 +172,7 @@ Without $R_{5}$:
 
 |  | Calculated |
 |:----:|:----:|
-| $V_{TH}$ | ? |
+| $V_{TH}$ | 8.09V |
 | $R_{TH}$ | ? |
 | $I_{N}$ | ? |
 | $V_{L}$ | ? |
@@ -188,15 +180,41 @@ Without $R_{5}$:
 
 ## Discussion
 ***Discussion Question 1:*** How much power does each resistor dissipate? Each branch? Total power? Is the power in equal to the power out? 
->
+
+Using $P=IV=I^2R = v^2/R$
+
+Resistors:
+
+$P_{R1} = 0.8247mW$
+
+$P_{R2} = 0.898514mW$
+
+$P_{R3} = 0.8247mW$
+
+$P_{R4} = 0.2975mW$
+
+Branches:
+
+$P_{branch1} = 0.8247mW$
+
+$P_{branch2} = 1.7232mW$
+
+$P_{branch3} = 0.8247mW$
+
+
+ $P_{total} = 3.3726mW$
+
+ $P_{in}$ is less than $P_{out}$.  
+
 
 
 ***Discussion Question 2:*** Does $I_{TH} = I_{L}$?
-> 
+In this circuit, both $I_{TH}$ and  $I_{L}$ are found by calculating the current through the the load using Ohms law and the Thevenin Voltage Theorem, so they would result in the same value. 
+
  
 
 
 ## Conclusion
-In this lab, several topics were touched on. These included soldering, KCL, KVL, and Thevenin circuit analysis. Working with soldering was meant to introduce the practice to students. Working with KCL and KVL helped students review these important concepts both in theory and in practice. Kirchhoff's laws are important to use when developing circuits, they can be used to analyze the amount of voltage or current at a point. This is notable because some components must operate at specific voltages or currents. The use of Thevenin theorem is also important when analyzing circuits.
+In this lab, several topics were touched on. These included soldering, KCL, KVL, and Thevenin circuit analysis. Working with soldering was meant to introduce the practice to students. Working with KCL and KVL helped students review these important concepts both in theory and in practice. Kirchhoff's laws are important to use when developing circuits, they can be used to analyze the amount of voltage or current at a point. This is notable because some components must operate at specific voltages of currents. The use of Thevenin theorem is also important when analyzing circuits.
 
 
