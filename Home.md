@@ -137,12 +137,13 @@ Without $R_{5}$:
 #### 2.1 - KCL
 
 #### Resistor values
-| Resistor | Color code | Expected Resistance (Ω) | Min allowable value (Ω) | Max allowable  value (Ω) | Measured Resistance (Ω) |
-|:--------:|:----------:|:-----------------------:|:-----------------------:|:------------------------:|:-----------------------:|
-|   R1     | Red, black, orange, gold    | 20000 +/- 5%   | 19000   | 21000   | 19770   |          
-|   R2     | Brown, black, orange, gold  | 10000 +/- 5%   | 9500    | 10500   | 9950    |
-|   R3     | Red, red, black, gold       | 22 +/- 5%      | 20.9    | 23.1    | 21.9    |
-|   R4     | Orange, orange, green, gold | 3300000 +/- 5% | 3135000 | 3465000 | 3378000 |
+| Resistor | Color code | Expected Resistance (KΩ) | Measured Resistance (KΩ) |
+|:--------:|:----------:|:-----------------------:|:-----------------------:|
+|   R1     | yellow, purple, red, gold | 4.7 +/- 5% | 4.633 |         
+|   R2     | blue, gray, red, gold  | 6.8 +/- 5%   | 6.7 |
+|   R3     | brown, green, orange, gold | 15 +/- 5% | 14.77 | 
+|   R4     | red, red, yellow, gold | 220 +/- 5% | 218.5 | 
+|   R5     | red, red, red, gold | 2.2 +/- 5% | 2.186 | 
 
 #### Voltage across/Current through $R_{5}$
 | | Measured |
@@ -179,11 +180,14 @@ Without $R_{5}$:
 
 ## Discussion
 ***Discussion Question 1:*** How much power does each resistor dissipate? Each branch? Total power? Is the power in equal to the power out? 
->
+> $P=IV=I2R$
 
 
 ***Discussion Question 2:*** Does $I_{TH} = I_{L}$?
 > 
+
+ 
+
  
 
 
